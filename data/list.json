@@ -346,7 +346,17 @@
                     "added": "2026-11-10"
                 },
                 {
-                    "name": "Testar expressão cron",
+                "name": "ShortcutGrid",
+                "url": "https://shortcutgrid.com/",
+                "description": "Atalhos de teclado, símbolos, códigos Alt e folhas de consulta imprimíveis, sem cadastro (em inglês).",
+                "tags": [
+                    "gratis",
+                    "sem-cadastro"
+                ],
+                "added": "2026-12-26"
+            },
+            {
+                "name": "Testar expressão cron",
                     "url": "https://myinfrastructure.click/tools/cron-tester",
                     "description": "O que uma expressão cron quer dizer e as próximas execuções, em UTC e em horário de Brasília.",
                     "tags": [
