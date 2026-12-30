@@ -466,6 +466,15 @@
             "description": "Receber sem expor o seu endereço e conferir se algo vazou.",
             "items": [
                 {
+                    "name": "Altworthy",
+                    "url": "https://altworthy.com/alternatives/gmail",
+                    "description": "Compare alternativas ao Gmail e veja quem controla cada serviço e quais oferecem um plano gratuito.",
+                    "tags": [
+                        "gratis"
+                    ],
+                    "added": "2026-12-30"
+                },
+                {
                     "name": "E-mail temporário",
                     "url": "https://ciromaciel.click/tools/receive-email",
                     "description": "Um endereço na hora para receber o código de um site sem entregar o seu; os e-mails somem em 8 dias.",
